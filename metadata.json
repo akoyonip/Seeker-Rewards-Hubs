@@ -1,0 +1,5 @@
+{
+  "name": "Seeker Rewards Hub",
+  "description": "A dashboard for Seeker users to track and claim rewards from various sources in the Solana ecosystem. It provides a unified view of claimable assets, upcoming airdrops, and performance metrics.",
+  "requestFramePermissions": []
+}
