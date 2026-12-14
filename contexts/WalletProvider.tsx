@@ -33,7 +33,7 @@ export const WalletProvider: React.FC<{ children: ReactNode }> = ({ children }) 
           identity: {
             name: 'Rewards Hub',
             uri: 'https://rewardshub.app',
-            icon: '/vite.svg',
+            icon: '/favicon.svg',
           },
         });
         return auth;

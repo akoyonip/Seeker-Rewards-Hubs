@@ -18,3 +18,7 @@ View your app in AI Studio: https://ai.studio/apps/drive/1Y6vpmuISAmu2buYmGV_Lj1
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## SEO
+
+Set `SITE_URL` (and optionally `GOOGLE_SITE_VERIFICATION`) before `npm run build`. See [SEO.md](SEO.md) for the full checklist.

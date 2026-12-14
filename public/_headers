@@ -1,0 +1,9 @@
+# Netlify / Cloudflare Pages response headers.
+# HSTS tells browsers to only ever use HTTPS for this domain.
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,26 +1,118 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Seeker Rewards Hub</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-  <script type="importmap">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Primary meta -->
+    <title>Seeker Rewards Hub – Track &amp; Claim Solana Rewards</title>
+    <meta name="description" content="Track and claim every Solana Seeker reward in one dashboard: $SKR, Jupiter, Tensor, Magic Eden and more, plus upcoming airdrops and snapshots." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="%SITE_URL%/" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <!-- %GOOGLE_SITE_VERIFICATION% -->
+
+    <!-- Enforce HTTPS for any sub-resource -->
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+
+    <!-- Icons & manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Seeker Rewards Hub" />
+    <meta property="og:title" content="Seeker Rewards Hub – Track &amp; Claim Solana Rewards" />
+    <meta property="og:description" content="One dashboard for every Solana Seeker reward, airdrop and snapshot." />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:image" content="%SITE_URL%/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Seeker Rewards Hub dashboard showing total claimable Solana rewards" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Seeker Rewards Hub – Track &amp; Claim Solana Rewards" />
+    <meta name="twitter:description" content="One dashboard for every Solana Seeker reward, airdrop and snapshot." />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Seeker Rewards Hub dashboard showing total claimable Solana rewards" />
+
+    <!-- Structured data (JSON-LD) -->
+    <script type="application/ld+json">
 {
-  "imports": {
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "@solana/web3.js": "https://esm.sh/@solana/web3.js",
-    "@solana-mobile/mobile-wallet-adapter-protocol": "https://esm.sh/@solana-mobile/mobile-wallet-adapter-protocol"
-  }
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "%SITE_URL%/#organization",
+      "name": "Seeker Rewards Hub",
+      "url": "%SITE_URL%/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "%SITE_URL%/icon-512.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "%SITE_URL%/#website",
+      "url": "%SITE_URL%/",
+      "name": "Seeker Rewards Hub",
+      "description": "Track and claim Solana Seeker rewards, airdrops and snapshots in one dashboard.",
+      "inLanguage": "en",
+      "publisher": { "@id": "%SITE_URL%/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "%SITE_URL%/#webpage",
+      "url": "%SITE_URL%/",
+      "name": "Seeker Rewards Hub – Track & Claim Solana Rewards",
+      "isPartOf": { "@id": "%SITE_URL%/#website" },
+      "about": { "@id": "%SITE_URL%/#app" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "%SITE_URL%/og-image.jpg", "width": 1200, "height": 630 },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "%SITE_URL%/#app",
+      "name": "Seeker Rewards Hub",
+      "url": "%SITE_URL%/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Android, Web",
+      "browserRequirements": "Requires JavaScript and a Solana Mobile Wallet Adapter compatible wallet",
+      "description": "A dashboard for Seeker users to track and claim rewards from across the Solana ecosystem, with a unified view of claimable assets, upcoming airdrops and performance metrics.",
+      "image": "%SITE_URL%/og-image.jpg",
+      "featureList": [
+        "Unified view of claimable Solana rewards",
+        "Total claimable value in USD",
+        "Upcoming airdrops and snapshots",
+        "Solana Mobile Wallet Adapter support"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "%SITE_URL%/#organization" }
+    }
+  ]
 }
-</script>
-</head>
-  <body class="bg-gray-900 text-white">
-    <div id="root"></div>
+    </script>
+  </head>
+  <body class="bg-black text-white">
+    <div id="root">
+      <!-- Pre-rendered shell: visible to crawlers and before JS loads; React replaces it on mount. -->
+      <main class="flex flex-col items-center justify-center min-h-screen text-center p-4">
+        <div class="bg-gray-800/50 p-8 rounded-2xl max-w-sm w-full">
+          <h1 class="text-3xl font-bold text-white mb-6">Welcome to <span class="block text-4xl font-extrabold text-purple-400">Rewards Hub</span></h1>
+          <p class="text-gray-400">Connect your Solana wallet to track and claim your rewards across the ecosystem.</p>
+        </div>
+      </main>
+    </div>
+    <noscript>
+      <p style="text-align:center;padding:1rem;color:#ccc">Seeker Rewards Hub needs JavaScript enabled to connect your Solana wallet.</p>
+    </noscript>
     <script type="module" src="/index.tsx"></script>
   </body>
 </html>
